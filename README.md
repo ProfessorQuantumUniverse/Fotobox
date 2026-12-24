@@ -231,3 +231,9 @@ Alle Hardware-/Netzwerkzugriffe sind gemockt (Kamera, Serial, nmcli, Nextcloud, 
 ## 📜 Lizenz
 
 Apache 2.0 – siehe [LICENSE](LICENSE).
+
+---
+
+<p align="center">
+  <a href="https://ko-fi.com/professorquantumuniverse"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi" height="30"></a>
+</p>
