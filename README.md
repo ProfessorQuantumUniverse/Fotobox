@@ -235,5 +235,5 @@ Apache 2.0 – siehe [LICENSE](LICENSE).
 ---
 
 <p align="center">
-  <a href="https://ko-fi.com/professorquantumuniverse"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi" height="30"></a>
+  <a href="https://ko-fi.com/universelab314"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi" height="30"></a>
 </p>
